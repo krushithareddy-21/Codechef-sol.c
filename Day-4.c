@@ -1,4 +1,4 @@
-//1. Red light, Green light:
+//Red and Green Light Game
 #include <stdio.h>
 
 int main() {
@@ -26,7 +26,8 @@ int main() {
     return 0;
 }
 
-//2.Difficulty Rating Order:
+//2. Difficulty rating order
+
 #include <stdio.h>
 
 int main() {
@@ -62,7 +63,7 @@ int main() {
     return 0;
 }
 
-//3.Second Largest:
+//3. Second Largest
 #include <stdio.h>
 
 int secondLargest(int a, int b, int c) {
@@ -85,8 +86,7 @@ int main() {
 
     return 0;
 }
-
-//4. Minimum Number of Coins:
+//4. Minimum no. of coins
 #include <stdio.h>
 
 int main() {
@@ -111,8 +111,7 @@ int main() {
     return 0;
 }
 
-//5.Speed Limit Test
-
+//5.Speed limit test
 #include <stdio.h>
 
 int main() {
